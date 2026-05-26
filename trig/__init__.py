@@ -1,0 +1,1 @@
+from .trig import sine, cosine, tangent, deg_to_rad, rad_to_deg
